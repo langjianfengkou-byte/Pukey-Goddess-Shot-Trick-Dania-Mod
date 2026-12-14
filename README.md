@@ -1,6 +1,6 @@
 # Dania Character & Japanese Voice Mod for PUKEY GODDESS SHOT TRICK
 
-**[Download the Windows installer · v0.9.5 beta · 97 included · 446 MiB](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)**　|　[Release notes and SHA-256](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/tag/v0.9.5)
+**[Download the Windows installer · v0.9.5 HD beta · 448 MiB](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)**　|　[Release notes and SHA-256](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/tag/v0.9.5)
 
 An unofficial fan mod for the Steam edition of **PUKEY GODDESS SHOT TRICK**. Play against Dania at the bar with new character art, cards and animated scenes. Install the visuals and Japanese voice pack together or separately.
 
@@ -24,13 +24,14 @@ The opening, standalone coins and all other player videos keep their original ap
 
 ### Upgrade from an earlier build
 
-**The version number and download link are unchanged.** If you downloaded v0.9.5 before module 97 appeared, download it again and extract it into a new folder. The current installer has a **97** checkbox. The archive SHA-256 starts with `4aa10a0f868a2bb5`.
+The original download links for both v0.9.4 and v0.9.5 now serve the **v0.9.5 HD update**. The version number stays the same. Check for **高清直替版** at the top of the installer. Unzip into a new folder. Existing installations do not update automatically.
 
-- With v0.9.5 already installed, select only **97**, then **一键替换** (Install).
-- With v0.9.4 installed, select **95**, **96** and **97**. The tool skips identical files.
-- To undo this revision, select only **97** in the new installer and click **停用所选**. Disabling the base visuals turns off all three add-ons.
+- For v0.9.5 with the full visuals, select **95 and 97** and click **一键替换**. For v0.9.4 visuals, select **95, 96 and 97**. The installer replaces known earlier files in place, backs them up and skips identical files. It stops on unrecognized files.
+- This release updates 87 textures and 51 clips within the existing modules. Fourteen dialogue scenes use larger, verified masters. Other clips use refined contours from the approved art. The 24 mouth sprites, audio and frame timing are unchanged.
+- To restore the [previous v0.9.5 package](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Previous-v0.9.5-before-HD.zip), use the new tool to disable only **95 and 97** first. Then use the previous complete package to reinstall these two modules.
+- Checked offline. Some fine edges may show slight colour fringing. In-game appearance still needs confirmation.
 
-The fixes have been checked offline. The exact in-game visibility, timing and background key of the new scenes are still under test.
+**Windows ZIP SHA-256**  `4105dad91aa417d8975b3c88c642c11d5df4a22d9962e6f1511cc92100bb377f`
 
 ### Disable or recover
 
@@ -53,18 +54,14 @@ The installer checks the game build and conflicting files before writing. If che
 
 ### 从旧包升级
 
-**版本号和下载链接不变。** 已下载过 v0.9.5 的用户请重新下载，解压到新目录。新版界面有 **97 号** 选项，压缩包 SHA-256 前 16 位为 `4aa10a0f868a2bb5`。
+两个下载入口均已同步为 **v0.9.5 高清直替版**。旧链接仍保留旧文件名，请认准安装器顶部的「高清直替版」。安装包需重新下载，完整解压到新文件夹。
 
-- 已安装上一包 v0.9.5 时，只勾选 **97 号**，点「一键替换」。要撤下本次精修，只勾选 **97 号**，点「停用所选」。
-- **97 号**更新原有 107 张贴图与 51 段影片。压低吧台角色亮度，同步口型遮挡色，修正手指、发丝和动作里的残留白底，清理平涂杂色。
-
-- 使用新版工具，从 v0.9.4 升级时请勾选 95、96、97 并点「一键替换」，同版文件自动跳过。
-- **95 号**修正趴吧台动作的指尖与星环截断、发丝泛白和边缘锯齿。**96 号**为「错乱之钟」出牌动画。离线检查通过，实机显示和节拍待验证。
-- 如铃铛异常，请只勾选 96 后点「停用所选」。要回退至 v0.9.4，只勾选 95、96、97 后停用。停用基础画面也会同时停用这三个模块。请使用精修版工具管理 97 号。
+- 已装 v0.9.5 整套画面，勾选 **95 和 97**，点「一键替换」。已装 v0.9.4 画面，勾选 **95、96 和 97**。已知旧件会先备份再同名替换，相同文件跳过，未知文件不会覆盖。
+- 本次更新原模块内的 87 张贴图与 51 段影片。其中 14 段对白回用较大的同版母稿，其他影片在已审画面上重建轮廓。保留 24 张口型、声音和原有节拍。少量细边放大时仍可能带色，游戏内效果待实测。
+- 退回[上一版 v0.9.5](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Previous-v0.9.5-before-HD.zip)，先用高清版工具只停用 **95、97**，再用上一版的完整安装包安装这两项。回到 v0.9.4 则只停用 **95、96、97**。停用基础画面会同时停用三个关联模块。
 
 工具未签名。可在下载目录中用 PowerShell 核对压缩包，结果应与 [SHA256SUMS.txt](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/SHA256SUMS.txt) 第一列相同。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Dania-Mod-v0.9.5-win.zip
 ```
-
