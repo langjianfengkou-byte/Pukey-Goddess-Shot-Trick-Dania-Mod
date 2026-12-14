@@ -4,16 +4,16 @@ An unofficial Windows mod for the Steam game. Play against Dania at the bar with
 
 | Windows download | Edition | Release notes |
 | --- | --- | --- |
-| **[v0.9.5 · Download ZIP](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)** | Refined edges, softer highlights and adjusted standing poses · 339 MiB | [v0.9.5 and SHA-256](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/tag/v0.9.5) |
+| **[v0.9.5 · Download ZIP](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)** | Revised edges, highlights and standing poses, plus the bell action · 340 MiB | [v0.9.5 and SHA-256](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/tag/v0.9.5) |
 | **[v0.9.4 · Download ZIP](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.4/Dania-Mod-v0.9.4-win.zip)** | Original release · 318 MiB | [v0.9.4 and SHA-256](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/tag/v0.9.4) |
 
-**Already installed the earlier HD build?** Save and close the game. Disable its extra modules 95, 96 and 97 using the matching old installer before installing either edition above. The current v0.9.5 installer displays **净边与色调版**. Download the ZIP again if your copy displays **高清直替版**.
+**Already installed the earlier HD build?** Save and close the game. Disable its extra modules 95, 96 and 97 using the matching old installer before installing either edition above. The current v0.9.5 installer displays **净边与色调版 · 含错乱之钟 · 修指**. If you downloaded v0.9.5 before the bell update, download it again from the same link.
 
 ### What is included
 
-- Dania’s character art and cards across 255 texture slots and 61 video segments, with 24 mouth shapes and placement corrections.
+- Dania’s character art and cards across 255 texture slots and 62 video segments in v0.9.5 (61 in v0.9.4), with 24 mouth shapes and placement corrections.
 - Optional Japanese voice pack with 709 lines and reactions.
-- v0.9.5 updates 85 textures and 51 clips from the original v0.9.4, with the same playback timing. Both editions retain the original opening, standalone coins and player videos. The extra bell animation from the older HD package is excluded.
+- v0.9.5 updates 85 textures and 51 clips from the original v0.9.4, with the same playback timing. The bell action for card 060 now includes seven redrawn hand poses across 81 frames at 24 fps. It is part of module 93. No extra module 96 is needed. Both editions retain the opening, standalone coins and other player videos.
 
 ### Install or upgrade
 
@@ -22,7 +22,7 @@ The game is sold separately. Both editions target **Steam App 4150720, build 272
 1. Close the game. Download one ZIP from the table and extract it to a new folder. Keep `资源.dsh` beside `达妮娅替换工具.exe`. GitHub’s automatic source archives do not include the installer.
 2. Run the installer and select the game folder containing `PUKEY_GODDESS_SHOT_TRICK.exe`. Click **检查** (Check).
 3. Select visuals, Japanese voice or both. Click **一键替换** (Install). After verification, start the game in Steam. For voice replacement, choose Japanese in the game.
-4. To upgrade from the original v0.9.4, install the v0.9.5 visuals directly. Only module 93 changes. The installer skips matching files in 92 and 94.
+4. To upgrade from the original v0.9.4 or the earlier edge-cleanup v0.9.5, install the v0.9.5 visuals directly. Only module 93 changes. The installer skips matching files in 92 and 94.
 
 Close the game before switching versions. Use **停用所选** (Disable selected) to disable the current visuals before reinstalling v0.9.4. For an interrupted operation use **恢复中断** (Recover) in the same installer. The new installer keeps recovery files in the same Steam library under `steamapps\DSH-备份\4150720`.
 
@@ -32,16 +32,16 @@ The new build passed offline file, video timing and isolated installation checks
 
 ## 酒鬼女神的酒诡 · 达妮娅角色与日语换声 MOD
 
-**[下载 0.9.5 净边与色调版](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)**　·　**[下载 0.9.4 首发原包](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.4/Dania-Mod-v0.9.4-win.zip)**
+**[下载 0.9.5 净边与色调版 · 含错乱之钟](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)**　·　**[下载 0.9.4 首发原包](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.4/Dania-Mod-v0.9.4-win.zip)**
 
-两个入口分别对应各自的版本。0.9.5 从首发原稿重新处理发梢、星环和手部边缘，压低偏亮的部分，调整背手站姿。仅更新 93 号画面包内的 85 张贴图和 51 段影片，保留 92 号日语换声、94 号口型与原有播放节拍。片头、独立硬币和玩家影片保留原版，本次不含旧版额外的铃铛动作。
+两个入口分别对应各自的版本。0.9.5 从首发原稿重新处理发梢、星环和手部边缘，压低偏亮的部分，调整背手站姿。更新 93 号画面包内的 85 张贴图和 51 段影片，保留 92 号日语换声、94 号口型与原有播放节拍。另补回 060「错乱之钟」出牌动作，重画七个握铃手势。全段 81 帧，3.375 秒。现在 93 号一共收录 62 段影片，无需另装 96 号。片头、独立硬币和其他玩家影片保持原样。
 
-需要已安装的 Steam 本体，适配构建 **27263398**。非官方测试版，工具未签名。已核对文件、视频时序及隔离目录安装，实机效果待验证。
+需要已安装的 Steam 本体，适配构建 **27263398**。非官方测试版，工具未签名。已核对隔离安装、游戏目录内的文件和影片时序，实机效果待验证。
 
-1. 保存并退出游戏。若装过旧高清版，先用当时的工具停用旧 95、96、97 号。新版请认准「净边与色调版」。
+1. 保存并退出游戏。若装过旧高清版，先用当时的工具停用旧 95、96、97 号。新版请认准「净边与色调版 · 含错乱之钟 · 修指」。之前下载的净边版可从原链接重新下载。
 2. 下载所选 ZIP，完整解压到新文件夹。保留「达妮娅替换工具.exe」和「资源.dsh」在同一目录。
 3. 手填或浏览选择含 `PUKEY_GODDESS_SHOT_TRICK.exe` 的游戏根目录，点「检查」。勾选画面或日语换声，点「一键替换」。启用换声后在游戏内选择日语。
-4. 首发版可直接升级到本版。要退回首发版，先用新版工具「停用所选」停用画面，再用首发工具装回。安装意外中断时，用同一版工具选相同目录并点「恢复中断」。
+4. 首发 0.9.4 和未含钟的净边 0.9.5 可直接升级。要退回首发版，先用新版工具「停用所选」停用画面，再用首发工具装回。安装意外中断时，用同一版工具选相同目录并点「恢复中断」。
 
 可在下载目录用 PowerShell 核对文件。把结果与对应发布页中的 SHA256SUMS.txt 比较。
 
@@ -49,3 +49,4 @@ The new build passed offline file, video timing and isolated installation checks
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Dania-Mod-v0.9.5-win.zip
 Get-FileHash -Algorithm SHA256 -LiteralPath .\Dania-Mod-v0.9.4-win.zip
 ```
+
