@@ -1,6 +1,6 @@
 # Dania Character & Japanese Voice Mod for PUKEY GODDESS SHOT TRICK
 
-**[Download the Windows installer · v0.9.5 beta · 320 MiB](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)**　|　[Release notes and SHA-256](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/tag/v0.9.5)
+**[Download the Windows installer · v0.9.5 beta · 97 included · 446 MiB](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/Dania-Mod-v0.9.5-win.zip)**　|　[Release notes and SHA-256](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/tag/v0.9.5)
 
 An unofficial fan mod for the Steam edition of **PUKEY GODDESS SHOT TRICK**. Play against Dania at the bar with new character art, cards and animated scenes. Install the visuals and Japanese voice pack together or separately.
 
@@ -11,6 +11,7 @@ An unofficial fan mod for the Steam edition of **PUKEY GODDESS SHOT TRICK**. Pla
 | Japanese voice | 709 dialogue lines and reactions |
 | 95 · Bar counter fix | Corrects finger and halo clipping, hair highlights and contour edges in two poses |
 | 96 · Bell animation | Replaces the 060 card’s player animation with a 3.375-second clip based on seven poses |
+| 97 · Visual polish | Adjusts bar-scene exposure and mouth shading, cleans up hand and hair edges, and reduces speckles in flat colours. Updates 107 textures and 51 clips in the base visuals. |
 
 The opening, standalone coins and all other player videos keep their original appearance. The game is sold separately. This beta targets **Windows 10/11**, **.NET Framework 4.8** and **Steam App 4150720, build 27263398**. Other builds have not been verified.
 
@@ -21,9 +22,13 @@ The opening, standalone coins and all other player videos keep their original ap
 3. Open the installer. Enter the folder containing `PUKEY_GODDESS_SHOT_TRICK.exe` or use **浏览** (Browse). Click **检查** (Check).
 4. Select the desired modules, then **一键替换** (Install). Wait for verification to finish. Start from Steam and choose Japanese in the game's voice settings to hear the voice pack.
 
-### Upgrade from v0.9.4
+### Upgrade from an earlier build
 
-Extract this release into a new folder. If the base visuals are already installed, select **95** and **96** in the new tool. Already installed files with matching hashes are skipped. To roll back, use the **new** tool, select only **95** and **96** and click **停用所选**. Disabling the base visuals also disables both fixes. You can disable **96** alone if the bell timing or transparency is off.
+**The version number and download link are unchanged.** If you downloaded v0.9.5 before module 97 appeared, download it again and extract it into a new folder. The current installer has a **97** checkbox. The archive SHA-256 starts with `4aa10a0f868a2bb5`.
+
+- With v0.9.5 already installed, select only **97**, then **一键替换** (Install).
+- With v0.9.4 installed, select **95**, **96** and **97**. The tool skips identical files.
+- To undo this revision, select only **97** in the new installer and click **停用所选**. Disabling the base visuals turns off all three add-ons.
 
 The fixes have been checked offline. The exact in-game visibility, timing and background key of the new scenes are still under test.
 
@@ -46,11 +51,16 @@ The installer checks the game build and conflicting files before writing. If che
 3. 校验成功后从 Steam 启动。使用换声包时请在游戏中选择日语语音。
 4. 需要停用时，退出游戏后点「停用所选」。安装意外中断时，选择相同目录，先点「恢复中断」。版本不符或检测到冲突时，请先核对提示。
 
-### 从 v0.9.4 升级
+### 从旧包升级
 
-- 使用新版工具，已装 93 和 94 的用户只需勾选 95 和 96 并点「一键替换」，同版文件自动跳过。
+**版本号和下载链接不变。** 已下载过 v0.9.5 的用户请重新下载，解压到新目录。新版界面有 **97 号** 选项，压缩包 SHA-256 前 16 位为 `4aa10a0f868a2bb5`。
+
+- 已安装上一包 v0.9.5 时，只勾选 **97 号**，点「一键替换」。要撤下本次精修，只勾选 **97 号**，点「停用所选」。
+- **97 号**更新原有 107 张贴图与 51 段影片。压低吧台角色亮度，同步口型遮挡色，修正手指、发丝和动作里的残留白底，清理平涂杂色。
+
+- 使用新版工具，从 v0.9.4 升级时请勾选 95、96、97 并点「一键替换」，同版文件自动跳过。
 - **95 号**修正趴吧台动作的指尖与星环截断、发丝泛白和边缘锯齿。**96 号**为「错乱之钟」出牌动画。离线检查通过，实机显示和节拍待验证。
-- 如铃铛异常，请只勾选 96 后点「停用所选」。要回退至 v0.9.4，只勾选 95 和 96 后停用。停用基础画面也会同时停用这两个模块。旧工具不识别 95 和 96。
+- 如铃铛异常，请只勾选 96 后点「停用所选」。要回退至 v0.9.4，只勾选 95、96、97 后停用。停用基础画面也会同时停用这三个模块。请使用精修版工具管理 97 号。
 
 工具未签名。可在下载目录中用 PowerShell 核对压缩包，结果应与 [SHA256SUMS.txt](https://github.com/langjianfengkou-byte/Pukey-Goddess-Shot-Trick-Dania-Mod/releases/download/v0.9.5/SHA256SUMS.txt) 第一列相同。
 
